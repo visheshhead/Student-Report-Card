@@ -1,0 +1,12 @@
+==== Report Card ====
+ID: 2
+Name: Shubham yadav 
+Attendance: 99%
+Subject 1 Marks: 78.00
+Subject 2 Marks: 98.00
+Subject 3 Marks: 88.00
+Subject 4 Marks: 99.00
+Subject 5 Marks: 88.00
+Extra-Curricular Marks: 90.00
+GPA: 4.51
+====================

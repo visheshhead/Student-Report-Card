@@ -1,0 +1,12 @@
+==== Report Card ====
+ID: 1
+Name: Vishesh Yadav
+Attendance: 95%
+Subject 1 Marks: 78.00
+Subject 2 Marks: 89.00
+Subject 3 Marks: 79.00
+Subject 4 Marks: 87.00
+Subject 5 Marks: 90.00
+Extra-Curricular Marks: 99.00
+GPA: 4.35
+====================

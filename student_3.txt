@@ -1,0 +1,13 @@
+==== Report Card ====
+ID: 3
+Name: vishal yadav
+Attendance: 99%
+Subject 1 Marks: 98.00
+Subject 2 Marks: 88.00
+Subject 3 Marks: 98.00
+Subject 4 Marks: 78.00
+Subject 5 Marks: 88.00
+Extra-Curricular Marks: 100.00
+GPA: 4.58
+*** Topper of the Class! ***
+====================
